@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fokey Kong</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="game-container">
+      <section class="info-panel" aria-label="Estado de la partida">
+        <div class="score">SCORE: <span id="score">0</span></div>
+        <div class="score">LEVEL: <span id="level">1</span></div>
+        <div class="score">GOAL: <span id="goal">0/0</span></div>
+        <div class="lives">LIVES: <span id="lives">3</span></div>
+      </section>
+      <canvas
+        id="gameCanvas"
+        width="960"
+        height="720"
+        aria-label="Juego arcade de plataformas"
+      ></canvas>
+      <p class="controls">
+        Flechas: mover | Arriba/abajo: escaleras | Espacio: salto corto | Pisa
+        todos los nodos y luego rescata | R: reiniciar
+      </p>
+    </main>
+    <script src="juego.js"></script>
+  </body>
+</html>

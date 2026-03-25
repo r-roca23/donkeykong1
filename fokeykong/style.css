@@ -1,0 +1,116 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #050505;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 24px;
+  font-family: "Courier New", monospace;
+}
+
+.game-container {
+  position: relative;
+  padding: 20px;
+  background: #000;
+  border: 4px solid #57e3ff;
+  border-radius: 8px;
+  box-shadow: 0 0 28px rgba(87, 227, 255, 0.18);
+  max-width: min(100%, 1020px);
+}
+
+.info-panel {
+  position: absolute;
+  top: -42px;
+  left: 0;
+  right: 0;
+  display: flex;
+  justify-content: space-between;
+  padding: 0 20px;
+  font-size: 18px;
+  font-weight: bold;
+  color: #ffe45c;
+  text-shadow: 2px 2px 0 #4c1557;
+  letter-spacing: 1px;
+}
+
+.score,
+.lives {
+  background: #0a0616;
+  padding: 6px 14px;
+  border: 2px solid #ff3fb4;
+  border-radius: 18px;
+}
+
+canvas {
+  display: block;
+  margin: 0 auto;
+  width: 960px;
+  max-width: 100%;
+  height: auto;
+  background: #020202;
+  border: 4px solid #ff3fb4;
+  border-radius: 4px;
+  box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.85);
+  cursor: pointer;
+}
+
+.controls {
+  text-align: center;
+  margin-top: 15px;
+  color: #7cefff;
+  font-size: 13px;
+  font-weight: bold;
+  background: #000;
+  border: 2px solid #57e3ff;
+  padding: 8px 20px;
+  border-radius: 22px;
+  display: inline-block;
+  width: auto;
+  letter-spacing: 1px;
+}
+
+@keyframes glow {
+  0% {
+    box-shadow:
+      0 0 12px rgba(255, 63, 180, 0.22),
+      inset 0 0 20px rgba(0, 0, 0, 0.7);
+    border-color: #ff3fb4;
+  }
+  100% {
+    box-shadow:
+      0 0 28px rgba(79, 232, 255, 0.34),
+      inset 0 0 20px rgba(0, 0, 0, 0.7);
+    border-color: #57e3ff;
+  }
+}
+
+canvas:hover {
+  animation: none;
+}
+
+@media (max-width: 1040px) {
+  .game-container {
+    width: 100%;
+    padding: 14px;
+  }
+
+  .info-panel {
+    position: static;
+    margin-bottom: 12px;
+    padding: 0;
+    font-size: 18px;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+
+  .controls {
+    width: 100%;
+    line-height: 1.5;
+  }
+}
